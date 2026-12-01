@@ -65,7 +65,7 @@ La gestión de roles permitirá adaptar los permisos y las operaciones disponibl
 
 A continuación puedes ver una demostración completa de la plataforma de aprendizaje, sus funcionalidades y su funcionamiento.
 
-[![Ver demostración completa de la aplicación](https://img.youtube.com/vi/-euKDOazo8A/hqdefault.jpg)](https://youtu.be/-euKDOazo8A)
+[![Ver demostración completa de la aplicación](https://img.youtube.com/vi/-euKDOazo8A/hqdefault.jpg)](https://youtu.be/Bd7Ve0qcc5k)
 
 *Haz clic en la imagen para reproducir el vídeo completo en YouTube.*
 
